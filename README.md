@@ -1,4 +1,4 @@
-# AutoPilot 0.1.0
-Native offline Android automation. WHEN / IF / THEN rules, 10 triggers, 8 actions, templates, logs and JSON backups.
+# AutoPilot 0.1.1
+Native Android automation with a dedicated smart charge limit. Use a compatible local HTTP smart plug dedicated to the phone charger and a verified OFF endpoint. A normal Android app cannot turn off the phone's charging hardware. No automatic ON. Device and plug testing required.
 
-Open Actions to download the debug-signed test APK after a successful build. Android 8 or later. Background scheduling is best-effort; device testing is required.
+Download the debug-signed APK from GitHub Releases. Export your rules before uninstalling an older debug build if its signing certificate differs.
