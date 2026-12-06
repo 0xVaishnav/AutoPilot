@@ -1,4 +1,2 @@
-# AutoPilot 0.1.1
-Native Android automation with a dedicated smart charge limit. Use a compatible local HTTP smart plug dedicated to the phone charger and a verified OFF endpoint. A normal Android app cannot turn off the phone's charging hardware. No automatic ON. Device and plug testing required.
-
-Download the debug-signed APK from GitHub Releases. Export your rules before uninstalling an older debug build if its signing certificate differs.
+# AutoPilot 0.2.0
+Android 8+ native automation, designed for Android 13. Bluetooth connection events, battery temperature, power saver and wired headset triggers; speech, torch, app/settings notification shortcuts, alarm tones, existing rule engine and local HTTP plug control. App shortcuts require a tap. Native phone-only charging cutoff, automatic Bluetooth toggling, location, MQTT, Shizuku and foreground game detection are not implemented. Device testing required. Export rules before replacing an older debug-signed install.
